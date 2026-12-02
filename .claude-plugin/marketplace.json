@@ -107,6 +107,11 @@
       "description": "shash.builds Niche Research: researches a content niche and turns it into a posting plan (top accounts, best posts of the last 90 days, audience questions, content gaps, 50 ranked video topics with hooks, posting times in ET, hashtags), every row sourced and dated, run on Haiku helpers."
     },
     {
+      "name": "life-wrapped",
+      "source": "./skills/life-wrapped",
+      "description": "shash.builds Life Wrapped: turns your year into tap-through story cards, like a year-end music recap but for your life. Claude interviews you, checks every fact with you, and builds one page."
+    },
+    {
       "name": "ai-resume",
       "source": "./skills/ai-resume",
       "description": "shash.builds AI Resume: builds a true, one-page, ATS-safe resume (HTML and PDF) for a target role from facts the user can back up, then runs Hallmark design checks and a humanizer pass. Lists missing facts instead of inventing them."

@@ -31,6 +31,7 @@ chat** as a paste-in prompt.
 | [Site Audit](site-audit) | A weak-site score from 0 to 100 and the 3 most specific, provable problems, in words an owner understands. Reads robots.txt, fetches one page | Before a pitch, or to check your own site |
 | [Mock Builder](mock-builder) | A one-page website mock in one HTML file, every placeholder marked as sample, with a shareable preview path | Showing a prospect instead of telling |
 | [Cold Email Drafter](cold-email-drafter) | A 3-email sequence (90 words or fewer, then day 3 and day 7) from the audit and the mock, with CAN-SPAM basics and a checker | First contact with a business |
+| [Life Wrapped](life-wrapped) | Your year as tap-through story cards, like a year-end music recap but for your life. Claude interviews you, checks every fact, builds one page | End of the year, or any big chapter |
 | [AI Resume](ai-resume) | A true, one-page, ATS-safe resume (HTML and PDF) for a target role, with design checks and a humanizer pass. Missing facts get listed, never invented | Applying for a job |
 | [Brutal Review](brutal-review) | A blunt second opinion from a different AI model (OpenAI, xAI, Anthropic, Google, Ollama or the claude CLI): verdict, score, ranked weaknesses with fixes | Before you bet on a plan, pitch, resume or code |
 | [Comment Drafter](comment-drafter) | Two comment options for each post you give it, in your voice, with no filler or pitch. Drafts only: never posts or logs in | Your daily commenting quest |
@@ -83,6 +84,7 @@ Then install the skills you want:
 /plugin install mock-builder@shashbuilds
 /plugin install cold-email-drafter@shashbuilds
 /plugin install ai-resume@shashbuilds
+/plugin install life-wrapped@shashbuilds
 /plugin install brutal-review@shashbuilds
 /plugin install comment-drafter@shashbuilds
 /plugin install agent-team@shashbuilds

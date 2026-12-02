@@ -22,6 +22,7 @@ SKILLS = [
     "super-mode",
     "comment-drafter",
     "ai-resume",
+    "life-wrapped",
     "site-audit",
     "lead-finder",
     "mock-builder",

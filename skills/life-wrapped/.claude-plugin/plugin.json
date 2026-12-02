@@ -1,0 +1,9 @@
+{
+  "name": "life-wrapped",
+  "displayName": "Life Wrapped by shash.builds",
+  "description": "shash.builds Life Wrapped: turns your year into tap-through story cards, like a music app's year-end recap but for your life. Claude interviews you, checks every fact with you, and builds one page you can keep or share.",
+  "author": {"name": "Shashwat Jain", "url": "https://github.com/Shash-Builds"},
+  "homepage": "https://github.com/Shash-Builds/shash.builds",
+  "license": "MIT",
+  "keywords": ["life wrapped", "year in review", "recap", "story cards", "personal", "reflection"]
+}

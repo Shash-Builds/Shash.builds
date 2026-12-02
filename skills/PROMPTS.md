@@ -11,6 +11,7 @@ Claude Project's instructions.
 | Harsh Buyer Review | [harsh-buyer-reviewer.md](harsh-buyer-review/skills/harsh-buyer-review/harsh-buyer-reviewer.md) | Sections 1 to 3: your product, price, market and buyer |
 | Social Media | [social-media.md](social-media/skills/social-media/social-media.md) | Nothing. Claude asks about your brand, audience and goal the first time |
 | Transcriber | [transcriber.md](transcriber/skills/transcriber/transcriber.md) (needs a Claude that can run code; otherwise it explains the phone options) | Nothing. Upload the recording |
+| Life Wrapped | [SKILL.md](life-wrapped/skills/life-wrapped/SKILL.md) with [template.html](life-wrapped/skills/life-wrapped/template.html) attached | Nothing. Claude interviews you about your year |
 | Humanizer | [humanizer.md](humanizer/skills/humanizer/humanizer.md) (sections 3 to 5 work by eye; the checker needs a Claude that can run code) | Your draft, the channel it's for, and a few things you've written yourself |
 | Clipper | [clipper.md](clipper/skills/clipper/clipper.md) (needs code execution and ffmpeg for the cutting) | The campaign brief and the long video |
 | LinkedIn | [linkedin.md](linkedin/skills/linkedin/linkedin.md), with [humanizer.md](humanizer/skills/humanizer/humanizer.md) for the final edit | Three things you've written yourself, who you want to reach, and what you want from LinkedIn |

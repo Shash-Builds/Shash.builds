@@ -21,6 +21,7 @@ and clips, product graphics, and soundtracks.
 | transcriber | Footage with speech: the transcript and captions the rough cut and subtitles start from |
 | humanizer | Scripts and voice-overs that sound spoken, not generated |
 | ai-resume | True one-page resumes and CVs |
+| life-wrapped | Year-in-review story cards |
 
 Foundation: careful-mode on the brief and every delivery; economy-mode for
 bulk steps; the memory sheet for brand rules.

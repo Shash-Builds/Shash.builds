@@ -248,6 +248,18 @@
       }
     },
     {
+      "name": "Life Wrapped",
+      "slug": "life-wrapped",
+      "kind": "skill",
+      "path": "skills/life-wrapped",
+      "summary": "Your year as tap-through story cards, built from true facts.",
+      "version": "1.0.0",
+      "install": {
+        "claude_code": "/plugin marketplace add Shash-Builds/shash.builds && /plugin install life-wrapped@shashbuilds",
+        "claude_ai": "life-wrapped-skill.zip from the latest GitHub Release"
+      }
+    },
+    {
       "name": "AI Resume",
       "slug": "ai-resume",
       "kind": "skill",

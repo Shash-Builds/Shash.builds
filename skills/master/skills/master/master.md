@@ -43,6 +43,7 @@ tools below. When a head needs one:
 | lead-finder | Finding local service businesses by trade and city from public sources | `skills/lead-finder/skills/lead-finder/SKILL.md` |
 | mock-builder | One-file one-page website mocks for prospects, labeled sample | `skills/mock-builder/skills/mock-builder/SKILL.md` |
 | cold-email-drafter | Short honest cold email sequences with CAN-SPAM basics | `skills/cold-email-drafter/skills/cold-email-drafter/SKILL.md` |
+| life-wrapped | A year or life chapter as tap-through story cards, from true facts | `skills/life-wrapped/skills/life-wrapped/SKILL.md` |
 | ai-resume | One-page, ATS-safe resumes and CVs from true facts, with design and humanizer checks | `skills/ai-resume/skills/ai-resume/SKILL.md` |
 | brutal-review | A blunt second opinion from a different AI model on plans, pitches, resumes and code | `skills/brutal-review/skills/brutal-review/SKILL.md` |
 | comment-drafter | Comment drafts for a batch of LinkedIn, X or Instagram posts, drafts only | `skills/comment-drafter/skills/comment-drafter/SKILL.md` |
